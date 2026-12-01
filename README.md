@@ -1,20 +1,36 @@
 ## Phil Finane
 
-Twenty-five years in recruitment. I now build the tools I spent that career wishing existed.
+I build tools for jobseekers and for people who follow the news closely. I design, build and run them solo.
 
-**MonardX** ([monardx.com](https://monardx.com)) is a live suite of AI-powered jobseeker tools. I designed, built, and run it solo.
+### Monard X Tools
 
-- CV Optimiser: job alignment, ATS enhancement, cover letters
-- Interview Prep Suite: STAR, CAR, PAR, SHARE and SOAR frameworks
+[monardx.com](https://monardx.com) is a live suite of AI-powered jobseeker tools.
+
+- CV Optimiser for job alignment, ATS enhancement and cover letters
+- Interview Prep Suite covering the STAR, CAR, PAR, SHARE and SOAR frameworks
 - LinkedIn Optimiser
 - Salary Benchmark
-- AI Jargon Buster: plain-English glossary and news feed
+- AI Jargon Buster, a plain-English glossary and news feed
 - Career Corner chatbot
 
-**Stack:** Python, Flask, PostgreSQL, Stripe, OpenRouter. Deployed on Replit Autoscale. Everything transient by design, no user content stored beyond an email address.
+Built with Python, Flask, PostgreSQL, Stripe and OpenRouter. Everything is transient by design. No user content is stored beyond an email address.
 
-The MonardX codebase is private. Happy to grant read access to a named reviewer, or walk through it live.
+### Clockwire
 
-I also wrote and published [*When the Ground Shifts*](https://monardx.com/books/when-the-ground-shifts), on job searching after AI displacement or redundancy. The follow-up is in progress.
+[clockwire.news](https://clockwire.news) is a global news aggregator, in development. It gathers reports from outlets around the world and shows how each story unfolds, with a live map and a Story Trail that sets out who reported what and when. It aggregates and never curates, so every report stays visible.
+
+Built with Python, Flask and PostgreSQL.
+
+### Test Rugby Index
+
+[The Test Rugby Index](https://philf06.github.io/test-rugby-index/) is a site that covers men's international Test rugby for the last 50+ years. It has head-to-head records, World Cup results and downloadable match data. In development, and the data is still being checked.
+
+### Writing
+
+I wrote and published [*When the Ground Shifts*](https://monardx.com/books/when-the-ground-shifts), on job searching after AI displacement or redundancy. The follow-up is in progress.
+
+### Code
+
+The MonardX and Clockwire codebases are private. Happy to grant read access to a named reviewer, or walk through either one live.
 
 Based in Cork, Ireland.
