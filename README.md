@@ -4,7 +4,7 @@ I build tools for jobseekers and for people who follow the news closely. I desig
 
 ### Monard X Tools
 
-[monardx.com](https://monardx.com) is a live suite of AI-powered jobseeker tools.
+[Monardx.com](https://monardx.com) is a live suite of AI-powered jobseeker tools.
 
 - CV Optimiser for job alignment, ATS enhancement and cover letters
 - Interview Prep Suite covering the STAR, CAR, PAR, SHARE and SOAR frameworks
@@ -17,7 +17,7 @@ Built with Python, Flask, PostgreSQL, Stripe and OpenRouter. Everything is trans
 
 ### Clockwire
 
-[clockwire.news](https://clockwire.news) is a global news aggregator, in development. It gathers reports from outlets around the world and shows how each story unfolds, with a live map and a Story Trail that sets out who reported what and when. It aggregates and never curates, so every report stays visible.
+[Clockwire.news](https://clockwire.news) is a global news aggregator, in development. It gathers reports from outlets around the world and shows how each story unfolds, with a live map and a Story Trail that sets out who reported what and when. It aggregates and never curates, so every report stays visible.
 
 Built with Python, Flask and PostgreSQL.
 
